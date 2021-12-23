@@ -14,3 +14,7 @@ It is normal that you may struggle to achieve the maximum score in a given round
 **Plagiarism is forbidden! Also, you should not copy solutions published here. Their goal is to show you implementation strategy.**
 
 Try to implement and debug your own solutions. Debugging is the most important skill you can improve in this course. The second skill is explaining and presenting your solutions to others on the whiteboard. This skill is required for job interviews to top tech companies.
+
+## Whiteboards: ##
+
+In the [Code](https://github.com/Xenox40/tki2021) section you can find whiteboards from remote classes.
